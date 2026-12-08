@@ -1,0 +1,8 @@
+{
+  "name": "tifinagh",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Yunus Kounkourou",
+  "main": "tifinagh.js",
+  "scripts": { "test": "node tests/parity.mjs" }
+}
